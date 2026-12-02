@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ABONAVA AI - Create intelligent quizzes and interactive learning experiences with artificial intelligence.">
+<title>ABONAVA AI — Intelligence Made Simple</title>
+<style>
+:root {
+  --bg:#080b18;
+  --panel:#11182c;
+  --line:#26314b;
+  --text:#f5f7ff;
+  --muted:#9aa7c2;
+  --blue:#647cff;
+  --purple:#a66bff;
+  --green:#31d6a0;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+}
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 7%;
+  border-bottom:1px solid var(--line);
+}
+.logo{font-size:23px;font-weight:800;letter-spacing:1px}
+.logo span{color:var(--blue)}
+nav a{
+  color:var(--muted);
+  text-decoration:none;
+  margin-left:22px;
+  font-size:14px;
+}
+nav a:hover{color:white}
+.hero{
+  max-width:1100px;
+  margin:auto;
+  padding:90px 22px 65px;
+  text-align:center;
+}
+.tag{
+  display:inline-block;
+  padding:9px 15px;
+  border:1px solid #39466c;
+  border-radius:30px;
+  color:#b9c6ff;
+  font-size:13px;
+}
+h1{
+  font-size:clamp(38px,7vw,68px);
+  line-height:1.08;
+  margin:25px 0 18px;
+}
+.gradient{
+  background:linear-gradient(90deg,#7890ff,#bd83ff);
+  -webkit-background-clip:text;
+  color:transparent;
+}
+.hero p{
+  color:var(--muted);
+  font-size:17px;
+  line-height:1.8;
+  max-width:650px;
+  margin:0 auto 30px;
+}
+.btn{
+  display:inline-block;
+  padding:15px 24px;
+  background:linear-gradient(100deg,var(--blue),var(--purple));
+  color:white;
+  text-decoration:none;
+  border-radius:10px;
+  font-weight:bold;
+  border:0;
+  cursor:pointer;
+}
+.secondary{
+  background:var(--panel);
+  border:1px solid var(--line);
+  margin-left:10px;
+}
+section{
+  max-width:1100px;
+  margin:auto;
+  padding:55px 22px;
+}
+.section-title{text-align:center;font-size:32px}
+.section-sub{
+  text-align:center;
+  color:var(--muted);
+  margin-bottom:35px;
+}
+.features{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:18px;
+}
+.feature{
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:16px;
+  padding:25px;
+}
+.feature .emoji{font-size:30px}
+.feature h3{margin:17px 0 10px}
+.feature p{color:var(--muted);line-height:1.7;font-size:14px}
+.quiz{
+  background:linear-gradient(145deg,#141e3c,#17132e);
+  border:1px solid #35416b;
+  padding:30px;
+  border-radius:18px;
+  max-width:700px;
+  margin:auto;
+}
+.quiz label{display:block;margin:18px 0 8px;color:#c5cde0}
+.quiz input,.quiz select{
+  width:100%;
+  padding:14px;
+  border-radius:9px;
+  background:#080f21;
+  border:1px solid var(--line);
+  color:white;
+  font-size:15px;
+}
+.quiz button{width:100%;margin-top:22px}
+#result{
+  margin-top:20px;
+  color:var(--green);
+  line-height:1.7;
+  white-space:pre-wrap;
+}
+footer{
+  text-align:center;
+  border-top:1px solid var(--line);
+  padding:30px 15px;
+  color:var(--muted);
+  font-size:13px;
+}
+@media(max-width:600px){
+  header{padding:17px}
+  nav a{margin-left:10px;font-size:12px}
+  .hero{padding-top:65px}
+  .secondary{margin:12px 0 0}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">ABONAVA<span> AI</span></div>
+  <nav>
+    <a href="#features">Features</a>
+    <a href="#quiz">AI Quiz</a>
+  </nav>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="tag">✦ The Future of Intelligent Learning</div>
+    <h1>Think Smarter.<br><span class="gradient">Learn with AI.</span></h1>
+    <p>
+      Discover a smarter way to learn. ABONAVA AI helps you create
+      interactive quizzes, explore new subjects and test your knowledge.
+    </p>
+    <a class="btn" href="#quiz">Explore AI Quiz</a>
+    <a class="btn secondary" href="#features">Discover More</a>
+  </div>
+
+  <section id="features">
+    <h2 class="section-title">Powerful AI Features</h2>
+    <p class="section-sub">Everything you need for a smarter learning experience.</p>
+
+    <div class="features">
+      <article class="feature">
+        <div class="emoji">🧠</div>
+        <h3>AI Quiz Generator</h3>
+        <p>Create questions on different subjects and challenge your knowledge.</p>
+      </article>
+      <article class="feature">
+        <div class="emoji">🌍</div>
+        <h3>Learn Anything</h3>
+        <p>Explore science, technology, business, history and more.</p>
+      </article>
+      <article class="feature">
+        <div class="emoji">⚡</div>
+        <h3>Instant Results</h3>
+        <p>Get feedback and explanations to understand your answers.</p>
+      </article>
+      <article class="feature">
+        <div class="emoji">📈</div>
+        <h3>Improve Every Day</h3>
+        <p>Build knowledge through interactive learning experiences.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="quiz">
+    <h2 class="section-title">Create Your AI Quiz</h2>
+    <p class="section-sub">Choose a subject and prepare your challenge.</p>
+
+    <div class="quiz">
+      <label for="topic">What do you want to learn?</label>
+      <input id="topic" type="text" placeholder="Example: Artificial Intelligence">
+
+      <label for="difficulty">Difficulty</label>
+      <select id="difficulty">
+        <option>Easy</option>
+        <option selected>Medium</option>
+        <option>Hard</option>
+      </select>
+
+      <label for="count">Number of questions</label>
+      <select id="count">
+        <option value="5">5 questions</option>
+        <option value="10">10 questions</option>
+        <option value="15">15 questions</option>
+      </select>
+
+      <button class="btn" onclick="createQuiz()">Prepare My Quiz</button>
+      <div id="result"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  © 2026 ABONAVA AI. All rights reserved.
+</footer>
+
+<script>
+async function createQuiz(){
+  const topic=document.getElementById('topic').value.trim();
+  const difficulty=document.getElementById('difficulty').value;
+  const count=document.getElementById('count').value;
+  const result=document.getElementById('result');
+
+  if(!topic){
+    result.textContent="Please enter a subject first.";
+    return;
+  }
+
+  result.textContent="Your quiz generator will be connected in the next development step.";
+}
+</script>
+
+</body>
+  </html>
+  
